@@ -15,7 +15,7 @@
       "连接 / 网络",
       "运行稳定性"
     ],
-    "data_contract": "Update firmware_data.json to refresh GitHub Pages; keep firmware.html stable. Regenerate standalone HTML for local sharing."
+    "data_contract": "Update data.json to refresh GitHub Pages; keep firmware.html stable. Regenerate standalone HTML for local sharing."
   },
   "firmware_releases": [
     {
