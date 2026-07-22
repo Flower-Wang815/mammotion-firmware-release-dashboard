@@ -1,0 +1,1867 @@
+{
+  "meta": {
+    "dashboard_title": "Mammotion Firmware Release Note 稳定性看板",
+    "scope": "Mammotion 割草机固件 Release Note；覆盖 2026 年初至今",
+    "source": "Mammotion Firmware Release Notes",
+    "generated_on": "2026/07/22",
+    "core_judgment": "功能扩张后进入稳定性收敛",
+    "lead": "Firmware 看板独立于 App 看板，用来观察底层执行质量、定位 / 地图可靠性、任务恢复、感知误报、充电能耗和复杂户外环境适应性。",
+    "tags": [
+      "地图 / 建图",
+      "定位 / 导航",
+      "任务控制 / 恢复",
+      "感知 / 避障",
+      "充电 / 能耗",
+      "连接 / 网络",
+      "运行稳定性"
+    ],
+    "data_contract": "Update firmware_data.json to refresh GitHub Pages; keep firmware.html stable. Regenerate standalone HTML for local sharing."
+  },
+  "firmware_releases": [
+    {
+      "date": "2026/07/18",
+      "date_range": [
+        "2026/07/18",
+        "2026/07/18"
+      ],
+      "version": "v2.3.27.23",
+      "title": "2026/07/18 - Firmware Release Log",
+      "type": "Fix Release",
+      "models": [
+        "LUBA 3 AWD",
+        "LUBA mini 2 AWD 1000",
+        "LUBA mini 2 AWD LiDAR 1500/1500H",
+        "YUKA mini 2 500 & 800",
+        "YUKA mini 2 800 LiDAR & 1000"
+      ],
+      "content": "- Fixed an issue where device positioning could fail.\n- Fixed an issue where maps could occasionally disappear.\n- Fixed an issue where the RTK reference station could incorrectly report movement.\n- Reduced false rear wheel lift alarms and enabled automatic task resumption once the false alarm is cleared.",
+      "translation": "- 修复设备定位可能失败的问题。\n- 修复地图偶发消失的问题。\n- 修复 RTK 基站可能误报移动的问题。\n- 降低后轮抬起误报，并在误报解除后支持自动恢复任务。",
+      "summary": "【新增功能】\n- 无。\n【优化/修复】\n- 修复定位失败、地图偶发消失、RTK 基站误报移动。\n- 降低后轮抬起误报，并支持误报解除后的自动任务恢复。\n【覆盖/说明】\n- 同一组修复覆盖 LUBA 3、LUBA mini 2、YUKA mini 2 多个主力规格。\n- 修复项集中在“定位—地图—RTK—传感器—任务恢复”闭环。",
+      "trend": "7 月中旬固件进入跨主力机型同步质量修复阶段，重点补齐底层可靠性链路。",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "传感器误报"
+      ],
+      "article_count": 5,
+      "sources": [
+        {
+          "date": "2026/07/18",
+          "model": "YUKA mini 2 800 LiDAR & 1000",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-2-800-lidar-1000-07-18-2026",
+          "version": "v2.3.27.23"
+        },
+        {
+          "date": "2026/07/18",
+          "model": "YUKA mini 2 500 & 800",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-logyuka-mini-2-500-800-07-18-2026",
+          "version": "v2.3.27.23"
+        },
+        {
+          "date": "2026/07/18",
+          "model": "LUBA mini 2 AWD LiDAR 1500/1500H",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-awd-1500-7-18-2026",
+          "version": "v2.3.27.23"
+        },
+        {
+          "date": "2026/07/18",
+          "model": "LUBA mini 2 AWD 1000",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-07-18-2026",
+          "version": "v2.3.27.23"
+        },
+        {
+          "date": "2026/07/18",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-18-7-2026",
+          "version": "v2.3.27.23"
+        }
+      ]
+    },
+    {
+      "date": "2026/07/14",
+      "date_range": [
+        "2026/07/14",
+        "2026/07/14"
+      ],
+      "version": "v2.3.27.20 / v2.3.27.21",
+      "title": "2026/07/14 - Firmware Release Log",
+      "type": "Optimization Release",
+      "models": [
+        "LUBA 3 AWD",
+        "LUBA mini 2 AWD 1000",
+        "LUBA mini 2 AWD LiDAR 1500/1500H",
+        "YUKA mini 2 500 & 800",
+        "YUKA mini 2 800 LiDAR & 1000"
+      ],
+      "content": "- Optimized device memory usage to improve efficiency.\n- Enhanced device positioning accuracy.\n- Improved operational stability during mowing.\n- Improved the accuracy of rear wheel lift detection.",
+      "translation": "- 优化设备内存使用，提高运行效率。\n- 提升设备定位精度。\n- 提升割草过程中的运行稳定性。\n- 提升后轮抬起检测准确性。",
+      "summary": "【新增功能】\n- 无。\n【优化/修复】\n- 优化内存效率、定位精度、割草运行稳定性。\n- 提升后轮抬起检测准确性。\n【覆盖/说明】\n- 覆盖 LUBA 3、LUBA mini 2、YUKA mini 2 多个规格。\n- 属于 07/18 集中修复前的基础性能与检测精度铺垫。",
+      "trend": "先优化性能与检测准确性，再进入误报、地图和任务恢复修复，体现质量问题逐层收敛。",
+      "themes": [
+        "定位 / 导航",
+        "传感器误报",
+        "运行稳定性",
+        "性能 / 内存"
+      ],
+      "article_count": 5,
+      "sources": [
+        {
+          "date": "2026/07/14",
+          "model": "YUKA mini 2 800 LiDAR & 1000",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-2-1000-800-lidar-07-14-2026",
+          "version": "v2.3.27.20"
+        },
+        {
+          "date": "2026/07/14",
+          "model": "YUKA mini 2 500 & 800",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-2-500-800-07-14-2026",
+          "version": "v2.3.27.21"
+        },
+        {
+          "date": "2026/07/14",
+          "model": "LUBA mini 2 AWD LiDAR 1500/1500H",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1500-07-14-2026",
+          "version": "2.3.27.20"
+        },
+        {
+          "date": "2026/07/14",
+          "model": "LUBA mini 2 AWD 1000",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1000-07-14-2026",
+          "version": "2.3.27.21"
+        },
+        {
+          "date": "2026/07/14",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-07-14-2026",
+          "version": "2.3.27.20"
+        }
+      ]
+    },
+    {
+      "date": "2026/06/17",
+      "date_range": [
+        "2026/06/01",
+        "2026/06/17"
+      ],
+      "version": "v2.3.25.12 / v2.3.25.16 / v2.3.25.19",
+      "title": "2026/06/17（覆盖 2026/06/01–2026/06/17） - Firmware Release Log",
+      "type": "Feature + Stability Release",
+      "models": [
+        "LUBA 3 AWD",
+        "LUBA mini 2 AWD 1000",
+        "LUBA mini 2 AWD LiDAR 1500/1500H",
+        "YUKA mini 2 800 LiDAR & 1000",
+        "YUKA mini Vision",
+        "YUKA mini Vision 700"
+      ],
+      "content": "- Added support for mapping a separate lawn by temporarily lifting the robot over obstacles (e.g. steps) on the way to it.\n- Added support for erasing recorded tracks by reversing the mower with the joystick during mapping, as well as Channel and No-go Zone creation.\n- Fixed issues related to Smart Charging.\n- Fixed false obstacle detections in certain scenarios.\n- Enhanced positioning precision and stability.\n- Optimized animal detection.\n- Improved navigation stability.\n- Enhanced iNavi service stability.",
+      "translation": "- 新增支持：前往独立草坪途中，可临时抬起机器人跨过台阶等障碍后继续建图。\n- 新增支持：在建图、通道和禁区创建过程中，可通过摇杆倒车擦除已记录轨迹。\n- 修复智能充电相关问题。\n- 修复部分场景下障碍物误检问题。\n- 提升定位精度与稳定性。\n- 优化动物检测。\n- 提升导航稳定性。\n- 增强 iNavi 服务稳定性。",
+      "summary": "【新增功能】\n- 支持抬起机器人跨越障碍后继续为独立草坪建图。\n- 支持建图 / 通道 / 禁区创建过程中用摇杆倒车擦除轨迹。\n【优化/修复】\n- 修复智能充电、障碍误检问题。\n- 提升定位、导航、动物检测和 iNavi 服务稳定性。\n【覆盖/说明】\n- 6 月多批次覆盖 LUBA 3、LUBA mini 2、YUKA mini Vision / mini 2。\n- 重点是复杂庭院建图能力与导航底座稳定性同步推进。",
+      "trend": "6 月开始从单机基础能力转向复杂庭院建图与 iNavi 稳定性，功能新增和底层修复并行。",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ],
+      "article_count": 11,
+      "sources": [
+        {
+          "date": "2026/06/17",
+          "model": "YUKA mini 2 800 LiDAR & 1000",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-2-1000-800-lidar-06-17-2026",
+          "version": "2.3.25.19"
+        },
+        {
+          "date": "2026/06/17",
+          "model": "LUBA mini 2 AWD LiDAR 1500/1500H",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1500-06-17-2026",
+          "version": "2.3.25.19"
+        },
+        {
+          "date": "2026/06/17",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-06-17-2026",
+          "version": "2.3.25.19"
+        },
+        {
+          "date": "2026/06/10",
+          "model": "YUKA mini Vision 700",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-vision-700-10-6-2026",
+          "version": "v2.3.25.16"
+        },
+        {
+          "date": "2026/06/10",
+          "model": "LUBA mini 2 AWD LiDAR 1500/1500H",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1500-06-10-2026",
+          "version": "2.3.25.16"
+        },
+        {
+          "date": "2026/06/10",
+          "model": "LUBA mini 2 AWD 1000",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1000-06-10-2026",
+          "version": "2.3.25.16"
+        },
+        {
+          "date": "2026/06/10",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-06-10-2026",
+          "version": "2.3.25.16"
+        },
+        {
+          "date": "2026/06/01",
+          "model": "YUKA mini Vision",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-vision-06-01-2026",
+          "version": "v2.3.25.12"
+        },
+        {
+          "date": "2026/06/01",
+          "model": "LUBA mini 2 AWD LiDAR 1500/1500H",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1500-06-01-2026",
+          "version": "2.3.25.12"
+        },
+        {
+          "date": "2026/06/01",
+          "model": "LUBA mini 2 AWD 1000",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1000-06-01-2026",
+          "version": "2.3.25.12"
+        },
+        {
+          "date": "2026/06/01",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-1-6-2026",
+          "version": "2.3.25.12"
+        }
+      ]
+    },
+    {
+      "date": "2026/05/27",
+      "date_range": [
+        "2026/05/27",
+        "2026/05/27"
+      ],
+      "version": "v1.15.21.1",
+      "title": "2026/05/27 - Firmware Release Log",
+      "type": "Existing Models Quality Release",
+      "models": [
+        "LUBA 2X",
+        "LUBA mini AWD",
+        "YUKA Plus",
+        "YUKA mini"
+      ],
+      "content": "- Improved remote connection performance and stability.\n- Optimized slope protection logic to ensure the robot safely retreats to flat ground after long-time stops on slopes.\n- Expanded obstacle library for better detection.\n- Optimized low-temperature charging efficiency.\n- Reduced iNavi NetRTK data usage.\n- Optimized detection accuracy for thin poles.\n- Fixed docking failures caused by low stone curbs.\n- Fixed positioning drift issues in open-field environments.\n- Fixed false water surface detection for specific objects.\n- Fixed switching failures between \"Antenna over Internet\" and \"iNavi NetRTK\" in poor networks.",
+      "translation": "- 提升远程连接性能与稳定性。\n- 优化坡面保护逻辑，确保机器人在坡面长时间停止后可安全退回平地。\n- 扩展障碍物库，提升检测能力。\n- 优化低温充电效率。\n- 降低 iNavi NetRTK 数据使用量。\n- 优化细杆类物体检测准确性。\n- 修复低矮石沿导致的回桩失败。\n- 修复开阔环境中的定位漂移问题。\n- 修复特定物体被误判为水面的情况。\n- 修复弱网下 “Antenna over Internet” 与 “iNavi NetRTK” 切换失败的问题。",
+      "summary": "【新增功能】\n- 无。\n【优化/修复】\n- 优化远程连接、坡面保护、低温充电、NetRTK 数据使用、细杆检测。\n- 修复低石沿回桩失败、开阔地定位漂移、水面误检、弱网下定位模式切换失败。\n【覆盖/说明】\n- 覆盖 LUBA mini、LUBA 2X、YUKA mini、YUKA Plus。\n- 既有机型仍在持续补齐连接、定位、充电和感知边界场景。",
+      "trend": "既有平台 5 月集中修复环境适应性问题，尤其是连接、坡面、低温、定位漂移和误检。",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ],
+      "article_count": 4,
+      "sources": [
+        {
+          "date": "2026/05/27",
+          "model": "YUKA mini",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-27-05-2026",
+          "version": "1.15.21.1"
+        },
+        {
+          "date": "2026/05/27",
+          "model": "YUKA Plus",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-plus-27-5-2026",
+          "version": "1.15.21.1"
+        },
+        {
+          "date": "2026/05/27",
+          "model": "LUBA mini AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-27-5-2026",
+          "version": "1.15.21.1"
+        },
+        {
+          "date": "2026/05/27",
+          "model": "LUBA 2X",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-2-x-27-5-2026",
+          "version": "1.15.21.1"
+        }
+      ]
+    },
+    {
+      "date": "2026/05/27",
+      "date_range": [
+        "2026/05/25",
+        "2026/05/27"
+      ],
+      "version": "v1.15.21.1 / V1.15.20.2403 / V1.15.20.4403",
+      "title": "2026/05/27（覆盖 2026/05/25–2026/05/27） - Firmware Release Log",
+      "type": "Existing Models Quality Release",
+      "models": [
+        "LUBA 2 AWD",
+        "YUKA 2024"
+      ],
+      "content": "- Improved remote connection performance and stability.\n- Optimized slope protection logic to ensure the robot safely retreats to flat ground after long-time stops on slopes.\n- Expanded obstacle library for better detection.\n- Optimized low-temperature charging efficiency.\n- Optimized detection accuracy for thin poles.\n- Fixed docking failures caused by low stone curbs.\n- Fixed positioning drift issues in open-field environments.\n- Fixed false water surface detection for specific objects.",
+      "translation": "- 提升远程连接性能与稳定性。\n- 优化坡面保护逻辑，确保机器人在坡面长时间停止后可安全退回平地。\n- 扩展障碍物库，提升检测能力。\n- 优化低温充电效率。\n- 优化细杆类物体检测准确性。\n- 修复低矮石沿导致的回桩失败。\n- 修复开阔环境中的定位漂移问题。\n- 修复特定物体被误判为水面的情况。",
+      "summary": "【新增功能】\n- 无。\n【优化/修复】\n- 优化远程连接、坡面保护、低温充电、细杆检测。\n- 扩展障碍物库，修复低石沿回桩失败、开阔地定位漂移、水面误检。\n【覆盖/说明】\n- 覆盖 LUBA 2 与 YUKA 2024。\n- 既有机型在 2026 年仍持续修复连接、定位、充电和感知稳定性。",
+      "trend": "旧平台没有停止维护，5 月仍围绕户外可靠性和连接稳定性补齐。",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ],
+      "article_count": 4,
+      "sources": [
+        {
+          "date": "2026/05/27",
+          "model": "YUKA 2024",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-27-05-2026",
+          "version": "1.15.21.1"
+        },
+        {
+          "date": "2026/05/27",
+          "model": "LUBA 2 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-2-05-27-2025",
+          "version": "1.15.21.1"
+        },
+        {
+          "date": "2026/05/25",
+          "model": "YUKA 2024",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-05-25-2026",
+          "version": "V1.15.20.2403"
+        },
+        {
+          "date": "2026/05/25",
+          "model": "LUBA 2 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-2-25-5-2026",
+          "version": "V1.15.20.4403"
+        }
+      ]
+    },
+    {
+      "date": "2026/05/11",
+      "date_range": [
+        "2026/04/29",
+        "2026/05/11"
+      ],
+      "version": "v2.3.23.14 / v2.3.23.19",
+      "title": "2026/05/11（覆盖 2026/04/29–2026/05/11） - Firmware Release Log",
+      "type": "Quality Optimization Release",
+      "models": [
+        "LUBA 3 AWD",
+        "LUBA mini 2 AWD 1000",
+        "YUKA mini Vision"
+      ],
+      "content": "- Fixed occasional out-of-boundary issues.\n- Added and refined voice prompts.\n- Improved the accuracy of task duration estimates.\n- Reduced unnecessary movements during operation.\n- Enhanced edge mowing to minimize missed spots at right-angle corners.\n- Straighter mowing paths on slopes.\n- Enhanced obstacle avoidance during edge mowing.\n- Reduced false alerts of channel blockage.\n- Improved detection and avoidance of small objects.\n- Enhanced positioning stability.",
+      "translation": "- 修复偶发越界问题。\n- 新增并优化语音提示。\n- 提升任务时长预估准确性。\n- 减少运行过程中的不必要移动。\n- 增强边缘割草，减少直角拐角漏割。\n- 优化坡面割草路径，使其更直。\n- 提升边缘割草过程中的避障能力。\n- 降低通道堵塞误报。\n- 提升小物体检测与避让能力。\n- 增强定位稳定性。",
+      "summary": "【新增功能】\n- 新增 / 优化语音提示。\n【优化/修复】\n- 修复偶发越界，优化任务时长预估、边缘割草、坡面路径、小物体避障、通道堵塞误报。\n【覆盖/说明】\n- 覆盖 LUBA 3、LUBA mini 2、YUKA mini Vision。\n- 问题集中在割草执行质量和边界 / 通道 / 坡面等复杂地形。",
+      "trend": "5 月前后开始明显关注作业质量细节：越界、漏割、坡面路径、通道误报和小物体避障。",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "传感器误报",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ],
+      "article_count": 5,
+      "sources": [
+        {
+          "date": "2026/05/11",
+          "model": "YUKA mini Vision",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-vision-11-5-2026",
+          "version": "2.3.23.19"
+        },
+        {
+          "date": "2026/05/11",
+          "model": "LUBA mini 2 AWD 1000",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1000-11-5-2026",
+          "version": "2.3.23.19"
+        },
+        {
+          "date": "2026/05/11",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-05-11-2026",
+          "version": "2.3.23.19"
+        },
+        {
+          "date": "2026/04/29",
+          "model": "YUKA mini Vision",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-vision-04-29-2026",
+          "version": "2.3.23.14"
+        },
+        {
+          "date": "2026/04/29",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/luba-3-release-log-04-29-2026",
+          "version": "2.3.23.14"
+        }
+      ]
+    },
+    {
+      "date": "2026/04/29",
+      "date_range": [
+        "2026/04/29",
+        "2026/04/29"
+      ],
+      "version": "v1.17.0.4312",
+      "title": "2026/04/29 - Firmware Release Log",
+      "type": "Map Stability Release",
+      "models": [
+        "LUBA mini LiDAR 1500"
+      ],
+      "content": "- Fixed map anomalies.\n- Enhanced positioning stability.\n- Improved iNavi service availability.",
+      "translation": "- 修复地图异常。\n- 增强定位稳定性。\n- Improved iNavi service availability.",
+      "summary": "【新增功能】\n- 无。\n【优化/修复】\n- 修复地图异常。\n- 增强定位稳定性和 iNavi 服务可用性。\n【覆盖/说明】\n- 面向 LUBA mini LiDAR 1500。\n- 说明 LiDAR 机型同样存在地图与 iNavi 稳定性补课。",
+      "trend": "LiDAR 版本的关键风险集中在地图异常、定位稳定性和 iNavi 可用性。",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "连接 / 网络",
+        "运行稳定性"
+      ],
+      "article_count": 1,
+      "sources": [
+        {
+          "date": "2026/04/29",
+          "model": "LUBA mini LiDAR 1500",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-lidar-1500-04-29-2026",
+          "version": "v1.17.0.4312"
+        }
+      ]
+    },
+    {
+      "date": "2026/04/15",
+      "date_range": [
+        "2026/04/15",
+        "2026/04/15"
+      ],
+      "version": "v2.3.22.28",
+      "title": "2026/04/15 - Firmware Release Log",
+      "type": "Feature + Perimeter Optimization",
+      "models": [
+        "LUBA 3 AWD",
+        "YUKA mini Vision"
+      ],
+      "content": "- Added map editing features to support partial adjustments of existing maps.\n- Added path previewing in Task Settings.\n- Added a feature to bypass lawn patterns when returning to the charging station.\n- Fixed occasional out-of-bounds issues in specific scenarios.\n- Improved the accuracy of estimated task duration.\n- Enhanced precision and smoothness of perimeter mowing.\n- Optimized motor speed during rotations to reduce lawn wear.\n- Refined obstacle recognition for more stable detection of small objects and animals.\n- Improved stability to reduce false \"trapped\" alerts caused by environmental interference.",
+      "translation": "- 新增地图编辑能力，支持对已有地图进行局部调整。\n- 新增任务设置中的路径预览。\n- 新增返回充电站时绕开草坪图案的能力。\n- 修复特定场景下偶发越界问题。\n- 提升任务预计时长准确性。\n- 提升边界割草的精度与平顺性。\n- 优化转向时电机速度，降低草坪磨损。\n- 优化障碍物识别，使小物体和动物检测更稳定。\n- 提升稳定性，减少环境干扰导致的“被困”误报。",
+      "summary": "【新增功能】\n- 新增地图局部编辑、任务路径预览、回桩绕开草坪图案。\n【优化/修复】\n- 修复特定场景越界；优化任务时长预估、边界割草、电机转向速度、障碍识别和“被困”误报。\n【覆盖/说明】\n- 覆盖 LUBA 3 与 YUKA mini Vision。\n- 说明 Mammotion 将地图资产编辑、任务可预期性和边界作业质量打包迭代。",
+      "trend": "地图编辑和路径预览进入固件侧配合，体现 App 体验背后需要固件执行能力同步支撑。",
+      "themes": [
+        "地图 / 建图",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ],
+      "article_count": 2,
+      "sources": [
+        {
+          "date": "2026/04/15",
+          "model": "YUKA mini Vision",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-vision-04-15-2026",
+          "version": "v2.3.22.28"
+        },
+        {
+          "date": "2026/04/15",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-04-15-2026",
+          "version": "2.3.22.28"
+        }
+      ]
+    },
+    {
+      "date": "2026/04/11",
+      "date_range": [
+        "2026/04/11",
+        "2026/04/11"
+      ],
+      "version": "v2.3.22.22",
+      "title": "2026/04/11 - Firmware Release Log",
+      "type": "Hotfix / Stability Release",
+      "models": [
+        "LUBA 3 AWD"
+      ],
+      "content": "- Improve network connection stability.\n- Fixed the occasional unexpected stopping while mowing.",
+      "translation": "- 提升网络连接稳定性。\n- 修复割草过程中偶发异常停止的问题。",
+      "summary": "【新增功能】\n- 无。\n【优化/修复】\n- 提升网络连接稳定性。\n- 修复割草过程中偶发异常停止。\n【覆盖/说明】\n- 单独面向 LUBA 3 AWD。\n- 属于连接稳定性和任务连续性的快速修复。",
+      "trend": "LUBA 3 在 4 月出现单机型稳定性修复，说明新平台早期仍需高频补齐连接和任务连续性问题。",
+      "themes": [
+        "任务控制 / 恢复",
+        "连接 / 网络",
+        "运行稳定性"
+      ],
+      "article_count": 1,
+      "sources": [
+        {
+          "date": "2026/04/11",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-awd-04-11-2026",
+          "version": "2.3.22.22"
+        }
+      ]
+    },
+    {
+      "date": "2026/04/07",
+      "date_range": [
+        "2026/04/07",
+        "2026/04/07"
+      ],
+      "version": "v2.3.22.11",
+      "title": "2026/04/07 - Firmware Release Log",
+      "type": "Feature Expansion Release",
+      "models": [
+        "LUBA 3 AWD"
+      ],
+      "content": "- Added map editing features to support partial adjustments of existing maps.\n- Added path previewing in Task Settings.\n- Added a feature to bypass lawn patterns when returning to the charging station.\n- Fixed occasional out-of-bounds issues in specific scenarios.\n- Improved the accuracy of estimated task duration.\n- Enhanced precision and smoothness of perimeter mowing.\n- Optimized motor speed during rotations to reduce lawn wear.\n- Improved efficiency by reducing redundant movements.\n- Enhanced positioning for more stable mapping and navigation.\n- Refined obstacle recognition for more stable detection of small objects and animals.\n- Improved stability at night and in rain to reduce false \"trapped\" alerts caused by environmental interference.\n- Improved boundary mowing near bushes and steps to minimize missed spots.",
+      "translation": "- 新增地图编辑能力，支持对已有地图进行局部调整。\n- 新增任务设置中的路径预览。\n- 新增返回充电站时绕开草坪图案的能力。\n- 修复特定场景下偶发越界问题。\n- 提升任务预计时长准确性。\n- 提升边界割草的精度与平顺性。\n- 优化转向时电机速度，降低草坪磨损。\n- 通过减少冗余移动提升作业效率。\n- 增强定位能力，使建图与导航更稳定。\n- 优化障碍物识别，使小物体和动物检测更稳定。\n- 提升夜间和雨天稳定性，减少环境干扰导致的“被困”误报。\n- 优化灌木和台阶附近的边界割草，减少漏割。",
+      "summary": "【新增功能】\n- 新增地图局部编辑、任务路径预览、回桩绕开草坪图案。\n【优化/修复】\n- 修复越界；优化边界割草、电机转向、冗余移动、定位建图、小物体 / 动物识别、夜雨环境“被困”误报。\n【覆盖/说明】\n- LUBA 3 在 4 月初一次性引入多项复杂场景能力。\n- 功能覆盖地图、任务、边界、感知、定位和特殊天气。",
+      "trend": "4 月初 LUBA 3 固件大版本更像复杂场景能力包，强调地图可编辑、路径可预览和边界执行质量。",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ],
+      "article_count": 1,
+      "sources": [
+        {
+          "date": "2026/04/07",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-awd-04-07-2026",
+          "version": "2.3.22.11"
+        }
+      ]
+    },
+    {
+      "date": "2026/04/04",
+      "date_range": [
+        "2026/04/04",
+        "2026/04/04"
+      ],
+      "version": "v1.16.0.4313",
+      "title": "2026/04/04 - Firmware Release Log",
+      "type": "Map Editing Release",
+      "models": [
+        "LUBA mini LiDAR 1500"
+      ],
+      "content": "- Added map editing features to support partial adjustments of existing maps.\n- Enhanced positioning for more stable mapping and navigation.",
+      "translation": "- 新增地图编辑能力，支持对已有地图进行局部调整。\n- 增强定位能力，使建图与导航更稳定。",
+      "summary": "【新增功能】\n- 新增地图局部编辑。\n【优化/修复】\n- 增强定位能力，使建图与导航更稳定。\n【覆盖/说明】\n- 面向 LUBA mini LiDAR 1500。\n- 地图编辑能力开始从 LUBA 3 扩展到 mini LiDAR 线。",
+      "trend": "地图局部编辑逐步跨机型铺开，但前提仍是定位与导航稳定性。",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "运行稳定性"
+      ],
+      "article_count": 1,
+      "sources": [
+        {
+          "date": "2026/04/04",
+          "model": "LUBA mini LiDAR 1500",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-1500-lidar-04-04-2026",
+          "version": "v1.16.0.4313"
+        }
+      ]
+    },
+    {
+      "date": "2026/03/26",
+      "date_range": [
+        "2026/03/26",
+        "2026/03/26"
+      ],
+      "version": "v1.15.18.4310",
+      "title": "2026/03/26 - Firmware Release Log",
+      "type": "Environment Adaptation Release",
+      "models": [
+        "LUBA mini LiDAR 1500"
+      ],
+      "content": "- Optimized slope protection logic to ensure the robot safely retreats to flat ground after long-time stops on slopes.\n- Expanded obstacle library for better detection.\n- Optimized low-temperature charging efficiency.\n- Optimized detection accuracy for thin poles.\n- Fixed docking failures caused by low stone curbs.\n- Fixed positioning drift issues in open-field environments.\n- Fixed false water surface detection for specific objects.",
+      "translation": "- 优化坡面保护逻辑，确保机器人在坡面长时间停止后可安全退回平地。\n- 扩展障碍物库，提升检测能力。\n- 优化低温充电效率。\n- 优化细杆类物体检测准确性。\n- 修复低矮石沿导致的回桩失败。\n- 修复开阔环境中的定位漂移问题。\n- 修复特定物体被误判为水面的情况。",
+      "summary": "【新增功能】\n- 无。\n【优化/修复】\n- 优化坡面保护、低温充电、细杆检测。\n- 扩展障碍物库，修复低石沿回桩失败、开阔地定位漂移、水面误检。\n【覆盖/说明】\n- 面向 LUBA mini LiDAR 1500。\n- 典型是户外复杂环境适应性修复。",
+      "trend": "mini LiDAR 早期重点是复杂户外环境适配，包括坡面、低温、细杆、水面误检和定位漂移。",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ],
+      "article_count": 1,
+      "sources": [
+        {
+          "date": "2026/03/26",
+          "model": "LUBA mini LiDAR 1500",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-lidar-26-3-2026",
+          "version": "v1.15.18.4310"
+        }
+      ]
+    },
+    {
+      "date": "2026/03/23",
+      "date_range": [
+        "2026/03/23",
+        "2026/03/23"
+      ],
+      "version": "v2.2.1.76",
+      "title": "2026/03/23 - Firmware Release Log",
+      "type": "Stability Fix Release",
+      "models": [
+        "LUBA 3 AWD"
+      ],
+      "content": "- Optimized obstacle-avoidance behavior during perimeter mowing.\n- Improved positioning performance in iNavi mode.\n- Fixed an issue where the battery could not be fully charged.\n- Fixed an issue where the robot did not reverse after the bumper was triggered during operation.",
+      "translation": "- 优化边界割草时的避障行为。\n- 提升 iNavi 模式下的定位表现。\n- 修复电池可能无法充满的问题。\n- 修复作业中触发保险杠后机器人未倒退的问题。",
+      "summary": "【新增功能】\n- 无。\n【优化/修复】\n- 优化边界割草避障与 iNavi 定位。\n- 修复电池无法充满、触发保险杠后未倒退。\n【覆盖/说明】\n- 聚焦 LUBA 3 AWD。\n- 从导航、充电到碰撞恢复，修复的是任务中断风险点。",
+      "trend": "3 月下旬 LUBA 3 开始补齐任务中断型问题，尤其是充电、碰撞恢复和 iNavi 定位。",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "充电 / 能耗",
+        "边界 / 边缘割草"
+      ],
+      "article_count": 1,
+      "sources": [
+        {
+          "date": "2026/03/23",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-03-23-2026",
+          "version": "2.2.1.76"
+        }
+      ]
+    },
+    {
+      "date": "2026/03/10",
+      "date_range": [
+        "2026/03/10",
+        "2026/03/10"
+      ],
+      "version": "v2.2.1.66",
+      "title": "2026/03/10 - Firmware Release Log",
+      "type": "Task Control Release",
+      "models": [
+        "LUBA 3 AWD"
+      ],
+      "content": "- Added settings for mowing along No-go Zone borders.\n- Added settings for direct recharging.\n- Increased perimeter mowing laps to 2 when using DropMow for better mowing effectiveness.\n- Reduced self-turning actions during mowing at perimeters to protect the lawn.\n- Cut the time limit for escape actions to reduce lawn damage.\n- Enhanced the accuracy of map borders in Auto-Mapping.\n- Fixed the issue of task failures caused by timeout of LiDAR startup at the low power-consumption mode.\n- Fixed the issue of accidental deletion of some map data.",
+      "translation": "- 新增沿禁区边界割草的设置。\n- 新增直接回充设置。\n- DropMow 模式下边界割草圈数增加至 2 圈，以提升割草效果。\n- 减少边界割草时的原地转向，降低草坪损伤。\n- 缩短脱困动作时间上限，减少草坪损伤。\n- 提升自动建图中的地图边界准确性。\n- 修复低功耗模式下 LiDAR 启动超时导致任务失败的问题。\n- 修复部分地图数据被意外删除的问题。",
+      "summary": "【新增功能】\n- 新增禁区边界割草、直接回充设置。\n- DropMow 边界割草增加至 2 圈。\n【优化/修复】\n- 减少边界转向和脱困时间，降低草坪损伤。\n- 提升自动建图边界准确性，修复低功耗 LiDAR 启动超时和地图数据误删。\n【覆盖/说明】\n- LUBA 3 从基础割草扩展到禁区、回充、DropMow 和地图资产安全。",
+      "trend": "3 月中旬重点是任务控制粒度和地图资产安全，开始把“能割”推进到“可控、少伤草、少丢图”。",
+      "themes": [
+        "地图 / 建图",
+        "任务控制 / 恢复",
+        "充电 / 能耗",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ],
+      "article_count": 1,
+      "sources": [
+        {
+          "date": "2026/03/10",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-10-3-2026",
+          "version": "2.2.1.66"
+        }
+      ]
+    },
+    {
+      "date": "2026/02/12",
+      "date_range": [
+        "2026/02/12",
+        "2026/02/12"
+      ],
+      "version": "v2.2.1.58",
+      "title": "2026/02/12 - Firmware Release Log",
+      "type": "Mapping Foundation Release",
+      "models": [
+        "LUBA 3 AWD"
+      ],
+      "content": "- Add automatic mapping function.\n- Optimized edge-cutting path for straighter lines.\n- Optimized slope driving logic to reduce wheel spin and turf wear.\n- Robot now follows the boundary by default when traveling to/from the task area.\n- Optimized positioning and navigation stability.\n- Added support for scheduled charging periods.",
+      "translation": "- 新增自动建图功能。\n- 优化边缘割草路径，使线条更直。\n- 优化坡面行驶逻辑，减少打滑和草坪磨损。\n- 机器人往返任务区域时默认沿边界行驶。\n- 优化定位与导航稳定性。\n- 新增支持设置定时充电时段。",
+      "summary": "【新增功能】\n- 新增自动建图、定时充电时段。\n【优化/修复】\n- 优化边缘割草路径、坡面行驶、往返任务区路径、定位导航稳定性。\n【覆盖/说明】\n- LUBA 3 年初建立自动建图和充电调度底座。\n- 重点从基础可用性进入自动化与复杂地形适配。",
+      "trend": "2 月 LUBA 3 进入自动建图和充电调度阶段，是后续复杂庭院能力的底层起点。",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "充电 / 能耗",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ],
+      "article_count": 1,
+      "sources": [
+        {
+          "date": "2026/02/12",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-02-12-2026",
+          "version": "2.2.1.58"
+        }
+      ]
+    },
+    {
+      "date": "2026/01/24",
+      "date_range": [
+        "2026/01/24",
+        "2026/01/24"
+      ],
+      "version": "v2.1.2.42",
+      "title": "2026/01/24 - Firmware Release Log",
+      "type": "Hotfix Release",
+      "models": [
+        "LUBA 3 AWD"
+      ],
+      "content": "- Optimize the recognition ability of obstacles\n- Fix the problem of the front of the car swaying during the movement of the equipment\n- Fix the problem of running too fast out of the channel\n- Fix the problem of some scenes cutting grass along the boundary and easily leaving the boundary",
+      "translation": "- 优化障碍物识别能力。\n- 修复设备移动过程中机身前部摆动的问题。\n- 修复出通道速度过快的问题。\n- 修复部分场景沿边界割草时容易越界的问题。",
+      "summary": "【新增功能】\n- 无。\n【优化/修复】\n- 优化障碍物识别。\n- 修复设备移动摆动、出通道过快、沿边界割草易越界。\n【覆盖/说明】\n- LUBA 3 年初 Hotfix。\n- 修复集中在运动控制、通道速度和边界安全。",
+      "trend": "新平台早期 Hotfix 直接指向运动控制和边界安全，说明执行控制稳定性是首批风险。",
+      "themes": [
+        "感知 / 避障",
+        "运行稳定性",
+        "边界 / 边缘割草"
+      ],
+      "article_count": 1,
+      "sources": [
+        {
+          "date": "2026/01/24",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-01-24-2026-hotfix-25-1-2026-2",
+          "version": "2.1.2.42"
+        }
+      ]
+    },
+    {
+      "date": "2026/01/10",
+      "date_range": [
+        "2026/01/10",
+        "2026/01/10"
+      ],
+      "version": "v2.1.2.27",
+      "title": "2026/01/10 - Firmware Release Log",
+      "type": "New Feature Release",
+      "models": [
+        "LUBA 3 AWD"
+      ],
+      "content": "- Added the DropMow feature-mow on unmapped lawns\n- Added a feature to set your preferred battery level for recharging and returning to work\n- Added a feature that the robot estimates the best time to recharge and resume work\n- Improved obstacle detection to recognize and avoid more types of objects\n- Improved turnaround speed to mow faster",
+      "translation": "- 新增 DropMow：支持在未建图草坪上割草。\n- 新增可设置回充并返回工作的偏好电量。\n- 新增机器人自动估算最佳回充与恢复工作时间的能力。\n- 提升障碍物检测，可识别并避让更多类型物体。\n- 提升转向速度，以提高割草效率。",
+      "summary": "【新增功能】\n- 新增 DropMow，支持未建图草坪割草。\n- 新增偏好回充电量设置，以及自动估算最佳回充与恢复工作时间。\n【优化/修复】\n- 提升障碍物识别与避让范围。\n- 提升转向速度以改善割草效率。\n【覆盖/说明】\n- LUBA 3 年初功能起步版本。\n- 核心是未建图作业、续航回充策略和基础避障效率。",
+      "trend": "1 月 LUBA 3 以 DropMow、回充恢复和避障效率作为固件能力起点。",
+      "themes": [
+        "地图 / 建图",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "充电 / 能耗",
+        "性能 / 内存"
+      ],
+      "article_count": 1,
+      "sources": [
+        {
+          "date": "2026/01/10",
+          "model": "LUBA 3 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-01-10-2026",
+          "version": "2.1.2.27"
+        }
+      ]
+    }
+  ],
+  "source_articles": [
+    {
+      "date": "2026/07/18",
+      "family": "YUKA mini",
+      "model": "YUKA mini 2 800 LiDAR & 1000",
+      "version": "v2.3.27.23",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-2-800-lidar-1000-07-18-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "传感器误报"
+      ]
+    },
+    {
+      "date": "2026/07/18",
+      "family": "YUKA mini",
+      "model": "YUKA mini 2 500 & 800",
+      "version": "v2.3.27.23",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-logyuka-mini-2-500-800-07-18-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "传感器误报"
+      ]
+    },
+    {
+      "date": "2026/07/18",
+      "family": "LUBA mini",
+      "model": "LUBA mini 2 AWD LiDAR 1500/1500H",
+      "version": "v2.3.27.23",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-awd-1500-7-18-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "传感器误报"
+      ]
+    },
+    {
+      "date": "2026/07/18",
+      "family": "LUBA mini",
+      "model": "LUBA mini 2 AWD 1000",
+      "version": "v2.3.27.23",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-07-18-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "传感器误报"
+      ]
+    },
+    {
+      "date": "2026/07/18",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "v2.3.27.23",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-18-7-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "传感器误报"
+      ]
+    },
+    {
+      "date": "2026/07/14",
+      "family": "YUKA mini",
+      "model": "YUKA mini 2 800 LiDAR & 1000",
+      "version": "v2.3.27.20",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-2-1000-800-lidar-07-14-2026",
+      "themes": [
+        "定位 / 导航",
+        "传感器误报",
+        "运行稳定性",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/07/14",
+      "family": "YUKA mini",
+      "model": "YUKA mini 2 500 & 800",
+      "version": "v2.3.27.21",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-2-500-800-07-14-2026",
+      "themes": [
+        "定位 / 导航",
+        "传感器误报",
+        "运行稳定性",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/07/14",
+      "family": "LUBA mini",
+      "model": "LUBA mini 2 AWD LiDAR 1500/1500H",
+      "version": "2.3.27.20",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1500-07-14-2026",
+      "themes": [
+        "定位 / 导航",
+        "传感器误报",
+        "运行稳定性",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/07/14",
+      "family": "LUBA mini",
+      "model": "LUBA mini 2 AWD 1000",
+      "version": "2.3.27.21",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1000-07-14-2026",
+      "themes": [
+        "定位 / 导航",
+        "传感器误报",
+        "运行稳定性",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/07/14",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.3.27.20",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-07-14-2026",
+      "themes": [
+        "定位 / 导航",
+        "传感器误报",
+        "运行稳定性",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/06/17",
+      "family": "YUKA mini",
+      "model": "YUKA mini 2 800 LiDAR & 1000",
+      "version": "2.3.25.19",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-2-1000-800-lidar-06-17-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/06/17",
+      "family": "LUBA mini",
+      "model": "LUBA mini 2 AWD LiDAR 1500/1500H",
+      "version": "2.3.25.19",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1500-06-17-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/06/17",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.3.25.19",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-06-17-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/06/10",
+      "family": "YUKA mini",
+      "model": "YUKA mini Vision 700",
+      "version": "v2.3.25.16",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-vision-700-10-6-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/06/10",
+      "family": "LUBA mini",
+      "model": "LUBA mini 2 AWD LiDAR 1500/1500H",
+      "version": "2.3.25.16",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1500-06-10-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/06/10",
+      "family": "LUBA mini",
+      "model": "LUBA mini 2 AWD 1000",
+      "version": "2.3.25.16",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1000-06-10-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/06/10",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.3.25.16",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-06-10-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/06/01",
+      "family": "YUKA mini",
+      "model": "YUKA mini Vision",
+      "version": "v2.3.25.12",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-vision-06-01-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/06/01",
+      "family": "LUBA mini",
+      "model": "LUBA mini 2 AWD LiDAR 1500/1500H",
+      "version": "2.3.25.12",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1500-06-01-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/06/01",
+      "family": "LUBA mini",
+      "model": "LUBA mini 2 AWD 1000",
+      "version": "2.3.25.12",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1000-06-01-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/06/01",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.3.25.12",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-1-6-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/05/27",
+      "family": "YUKA mini",
+      "model": "YUKA mini",
+      "version": "1.15.21.1",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-27-05-2026",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/05/27",
+      "family": "YUKA",
+      "model": "YUKA Plus",
+      "version": "1.15.21.1",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-plus-27-5-2026",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/05/27",
+      "family": "YUKA",
+      "model": "YUKA 2024",
+      "version": "1.15.21.1",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-27-05-2026",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/05/27",
+      "family": "LUBA mini",
+      "model": "LUBA mini AWD",
+      "version": "1.15.21.1",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-27-5-2026",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/05/27",
+      "family": "LUBA 2",
+      "model": "LUBA 2X",
+      "version": "1.15.21.1",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-2-x-27-5-2026",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/05/27",
+      "family": "LUBA 2",
+      "model": "LUBA 2 AWD",
+      "version": "1.15.21.1",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-2-05-27-2025",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/05/25",
+      "family": "YUKA",
+      "model": "YUKA 2024",
+      "version": "V1.15.20.2403",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-05-25-2026",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/05/25",
+      "family": "LUBA 2",
+      "model": "LUBA 2 AWD",
+      "version": "V1.15.20.4403",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-2-25-5-2026",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "连接 / 网络",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/05/11",
+      "family": "YUKA mini",
+      "model": "YUKA mini Vision",
+      "version": "2.3.23.19",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-vision-11-5-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "传感器误报",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ]
+    },
+    {
+      "date": "2026/05/11",
+      "family": "LUBA mini",
+      "model": "LUBA mini 2 AWD 1000",
+      "version": "2.3.23.19",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1000-11-5-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "传感器误报",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ]
+    },
+    {
+      "date": "2026/05/11",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.3.23.19",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-05-11-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "传感器误报",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ]
+    },
+    {
+      "date": "2026/04/29",
+      "family": "YUKA mini",
+      "model": "YUKA mini Vision",
+      "version": "2.3.23.14",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-vision-04-29-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "传感器误报",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ]
+    },
+    {
+      "date": "2026/04/29",
+      "family": "LUBA mini",
+      "model": "LUBA mini LiDAR 1500",
+      "version": "v1.17.0.4312",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-lidar-1500-04-29-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/04/29",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.3.23.14",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/luba-3-release-log-04-29-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "传感器误报",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ]
+    },
+    {
+      "date": "2026/04/15",
+      "family": "YUKA mini",
+      "model": "YUKA mini Vision",
+      "version": "v2.3.22.28",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-vision-04-15-2026",
+      "themes": [
+        "地图 / 建图",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ]
+    },
+    {
+      "date": "2026/04/15",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.3.22.28",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-04-15-2026",
+      "themes": [
+        "地图 / 建图",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ]
+    },
+    {
+      "date": "2026/04/11",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.3.22.22",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-awd-04-11-2026",
+      "themes": [
+        "任务控制 / 恢复",
+        "连接 / 网络",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/04/07",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.3.22.11",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-awd-04-07-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/04/04",
+      "family": "LUBA mini",
+      "model": "LUBA mini LiDAR 1500",
+      "version": "v1.16.0.4313",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-1500-lidar-04-04-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "运行稳定性"
+      ]
+    },
+    {
+      "date": "2026/03/26",
+      "family": "LUBA mini",
+      "model": "LUBA mini LiDAR 1500",
+      "version": "v1.15.18.4310",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-lidar-26-3-2026",
+      "themes": [
+        "定位 / 导航",
+        "感知 / 避障",
+        "传感器误报",
+        "充电 / 能耗",
+        "运行稳定性",
+        "地形 / 草坪保护",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/03/23",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.2.1.76",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-03-23-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "充电 / 能耗",
+        "边界 / 边缘割草"
+      ]
+    },
+    {
+      "date": "2026/03/10",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.2.1.66",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-10-3-2026",
+      "themes": [
+        "地图 / 建图",
+        "任务控制 / 恢复",
+        "充电 / 能耗",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ]
+    },
+    {
+      "date": "2026/02/12",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.2.1.58",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-02-12-2026",
+      "themes": [
+        "地图 / 建图",
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "充电 / 能耗",
+        "运行稳定性",
+        "边界 / 边缘割草",
+        "地形 / 草坪保护"
+      ]
+    },
+    {
+      "date": "2026/01/24",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.1.2.42",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-01-24-2026-hotfix-25-1-2026-2",
+      "themes": [
+        "感知 / 避障",
+        "运行稳定性",
+        "边界 / 边缘割草"
+      ]
+    },
+    {
+      "date": "2026/01/10",
+      "family": "LUBA 3",
+      "model": "LUBA 3 AWD",
+      "version": "2.1.2.27",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-01-10-2026",
+      "themes": [
+        "地图 / 建图",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "充电 / 能耗",
+        "性能 / 内存"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "name": "定位 / 导航",
+      "count": 40,
+      "total": 46,
+      "ratio": 0.87,
+      "level": "high"
+    },
+    {
+      "name": "传感器误报",
+      "count": 38,
+      "total": 46,
+      "ratio": 0.826,
+      "level": "high"
+    },
+    {
+      "name": "运行稳定性",
+      "count": 38,
+      "total": 46,
+      "ratio": 0.826,
+      "level": "high"
+    },
+    {
+      "name": "感知 / 避障",
+      "count": 31,
+      "total": 46,
+      "ratio": 0.674,
+      "level": "high"
+    },
+    {
+      "name": "充电 / 能耗",
+      "count": 27,
+      "total": 46,
+      "ratio": 0.587,
+      "level": "mid"
+    },
+    {
+      "name": "地图 / 建图",
+      "count": 24,
+      "total": 46,
+      "ratio": 0.522,
+      "level": "mid"
+    },
+    {
+      "name": "连接 / 网络",
+      "count": 21,
+      "total": 46,
+      "ratio": 0.457,
+      "level": "mid"
+    },
+    {
+      "name": "地形 / 草坪保护",
+      "count": 19,
+      "total": 46,
+      "ratio": 0.413,
+      "level": "mid"
+    },
+    {
+      "name": "任务控制 / 恢复",
+      "count": 18,
+      "total": 46,
+      "ratio": 0.391,
+      "level": "low"
+    },
+    {
+      "name": "性能 / 内存",
+      "count": 16,
+      "total": 46,
+      "ratio": 0.348,
+      "level": "low"
+    },
+    {
+      "name": "边界 / 边缘割草",
+      "count": 12,
+      "total": 46,
+      "ratio": 0.261,
+      "level": "low"
+    }
+  ],
+  "timeline": [
+    {
+      "period": "2026/07",
+      "recency": "newest",
+      "title": "跨主力机型同步质量修复",
+      "body": "LUBA 3、LUBA mini 2、YUKA mini 2 同步修复定位失败、地图消失、RTK 误报移动、后轮抬起误报与任务自动恢复。",
+      "signal": "从功能扩张转入稳定性收敛。"
+    },
+    {
+      "period": "2026/06",
+      "recency": "recent",
+      "title": "复杂庭院建图与 iNavi 稳定性铺开",
+      "body": "独立草坪建图、轨迹擦除、智能充电、障碍误检、动物检测、导航和 iNavi 服务稳定性多机型覆盖。",
+      "signal": "建图能力不再只是 App 入口，固件执行链路同步增强。"
+    },
+    {
+      "period": "2026/05",
+      "recency": "mid",
+      "title": "既有机型与新机型的户外环境补课",
+      "body": "LUBA / YUKA 既有线修复远程连接、坡面保护、低温充电、开阔地漂移、回桩失败、水面误检等问题。",
+      "signal": "旧平台仍有维护价值，风险集中在真实户外复杂环境。"
+    },
+    {
+      "period": "2026/04",
+      "recency": "mid",
+      "title": "地图编辑、路径预览、边界作业质量增强",
+      "body": "LUBA 3 / YUKA mini Vision / mini LiDAR 引入地图局部编辑、路径预览，并持续优化边界割草、越界、误报和障碍识别。",
+      "signal": "地图资产、任务可预期性和边界体验成为核心竞争点。"
+    },
+    {
+      "period": "2026/03",
+      "recency": "old",
+      "title": "任务控制、禁区边界和安全恢复修复",
+      "body": "禁区边界割草、直接回充、DropMow 圈数、LiDAR 低功耗启动、地图误删、电池充满和保险杠恢复等问题被集中处理。",
+      "signal": "任务控制粒度提升，同时暴露地图资产安全和中断恢复风险。"
+    },
+    {
+      "period": "2026/01–02",
+      "recency": "oldest",
+      "title": "LUBA 3 年初固件能力起步",
+      "body": "DropMow、自动建图、偏好回充电量、最佳回充与恢复估算、定时充电、坡面逻辑和早期 Hotfix。",
+      "signal": "新平台先搭建自动化与续航底座，随后快速进入运动控制和边界安全修复。"
+    }
+  ],
+  "matrix": {
+    "themes": [
+      "地图 / 建图",
+      "任务控制 / 恢复",
+      "定位 / 导航",
+      "感知 / 避障",
+      "充电 / 能耗",
+      "连接 / 网络",
+      "运行稳定性"
+    ],
+    "rows": [
+      {
+        "model": "LUBA 3 AWD",
+        "article_count": 15,
+        "cells": {
+          "地图 / 建图": 9,
+          "任务控制 / 恢复": 10,
+          "定位 / 导航": 10,
+          "感知 / 避障": 10,
+          "充电 / 能耗": 9,
+          "连接 / 网络": 4,
+          "运行稳定性": 11
+        },
+        "judgement": "地图与定位共同高频，属于底座风险重点"
+      },
+      {
+        "model": "LUBA mini 2 AWD 1000",
+        "article_count": 5,
+        "cells": {
+          "地图 / 建图": 3,
+          "任务控制 / 恢复": 2,
+          "定位 / 导航": 5,
+          "感知 / 避障": 3,
+          "充电 / 能耗": 2,
+          "连接 / 网络": 2,
+          "运行稳定性": 4
+        },
+        "judgement": "地图与定位共同高频，属于底座风险重点"
+      },
+      {
+        "model": "LUBA mini 2 AWD LiDAR 1500/1500H",
+        "article_count": 5,
+        "cells": {
+          "地图 / 建图": 4,
+          "任务控制 / 恢复": 1,
+          "定位 / 导航": 5,
+          "感知 / 避障": 3,
+          "充电 / 能耗": 3,
+          "连接 / 网络": 3,
+          "运行稳定性": 4
+        },
+        "judgement": "地图与定位共同高频，属于底座风险重点"
+      },
+      {
+        "model": "YUKA mini Vision",
+        "article_count": 4,
+        "cells": {
+          "地图 / 建图": 2,
+          "任务控制 / 恢复": 3,
+          "定位 / 导航": 3,
+          "感知 / 避障": 4,
+          "充电 / 能耗": 2,
+          "连接 / 网络": 1,
+          "运行稳定性": 4
+        },
+        "judgement": "地图与定位共同高频，属于底座风险重点"
+      },
+      {
+        "model": "LUBA mini LiDAR 1500",
+        "article_count": 3,
+        "cells": {
+          "地图 / 建图": 2,
+          "任务控制 / 恢复": 0,
+          "定位 / 导航": 3,
+          "感知 / 避障": 1,
+          "充电 / 能耗": 1,
+          "连接 / 网络": 1,
+          "运行稳定性": 3
+        },
+        "judgement": "地图与定位共同高频，属于底座风险重点"
+      },
+      {
+        "model": "YUKA mini 2 800 LiDAR & 1000",
+        "article_count": 3,
+        "cells": {
+          "地图 / 建图": 2,
+          "任务控制 / 恢复": 1,
+          "定位 / 导航": 3,
+          "感知 / 避障": 1,
+          "充电 / 能耗": 1,
+          "连接 / 网络": 1,
+          "运行稳定性": 2
+        },
+        "judgement": "地图与定位共同高频，属于底座风险重点"
+      },
+      {
+        "model": "LUBA 2 AWD",
+        "article_count": 2,
+        "cells": {
+          "地图 / 建图": 0,
+          "任务控制 / 恢复": 0,
+          "定位 / 导航": 2,
+          "感知 / 避障": 2,
+          "充电 / 能耗": 2,
+          "连接 / 网络": 2,
+          "运行稳定性": 2
+        },
+        "judgement": "覆盖问题面较宽，需按版本持续追踪"
+      },
+      {
+        "model": "YUKA 2024",
+        "article_count": 2,
+        "cells": {
+          "地图 / 建图": 0,
+          "任务控制 / 恢复": 0,
+          "定位 / 导航": 2,
+          "感知 / 避障": 2,
+          "充电 / 能耗": 2,
+          "连接 / 网络": 2,
+          "运行稳定性": 2
+        },
+        "judgement": "覆盖问题面较宽，需按版本持续追踪"
+      },
+      {
+        "model": "YUKA mini 2 500 & 800",
+        "article_count": 2,
+        "cells": {
+          "地图 / 建图": 1,
+          "任务控制 / 恢复": 1,
+          "定位 / 导航": 2,
+          "感知 / 避障": 0,
+          "充电 / 能耗": 0,
+          "连接 / 网络": 0,
+          "运行稳定性": 1
+        },
+        "judgement": "地图与定位共同高频，属于底座风险重点"
+      },
+      {
+        "model": "LUBA 2X",
+        "article_count": 1,
+        "cells": {
+          "地图 / 建图": 0,
+          "任务控制 / 恢复": 0,
+          "定位 / 导航": 1,
+          "感知 / 避障": 1,
+          "充电 / 能耗": 1,
+          "连接 / 网络": 1,
+          "运行稳定性": 1
+        },
+        "judgement": "覆盖问题面较宽，需按版本持续追踪"
+      },
+      {
+        "model": "LUBA mini AWD",
+        "article_count": 1,
+        "cells": {
+          "地图 / 建图": 0,
+          "任务控制 / 恢复": 0,
+          "定位 / 导航": 1,
+          "感知 / 避障": 1,
+          "充电 / 能耗": 1,
+          "连接 / 网络": 1,
+          "运行稳定性": 1
+        },
+        "judgement": "覆盖问题面较宽，需按版本持续追踪"
+      },
+      {
+        "model": "YUKA Plus",
+        "article_count": 1,
+        "cells": {
+          "地图 / 建图": 0,
+          "任务控制 / 恢复": 0,
+          "定位 / 导航": 1,
+          "感知 / 避障": 1,
+          "充电 / 能耗": 1,
+          "连接 / 网络": 1,
+          "运行稳定性": 1
+        },
+        "judgement": "覆盖问题面较宽，需按版本持续追踪"
+      },
+      {
+        "model": "YUKA mini",
+        "article_count": 1,
+        "cells": {
+          "地图 / 建图": 0,
+          "任务控制 / 恢复": 0,
+          "定位 / 导航": 1,
+          "感知 / 避障": 1,
+          "充电 / 能耗": 1,
+          "连接 / 网络": 1,
+          "运行稳定性": 1
+        },
+        "judgement": "覆盖问题面较宽，需按版本持续追踪"
+      },
+      {
+        "model": "YUKA mini Vision 700",
+        "article_count": 1,
+        "cells": {
+          "地图 / 建图": 1,
+          "任务控制 / 恢复": 0,
+          "定位 / 导航": 1,
+          "感知 / 避障": 1,
+          "充电 / 能耗": 1,
+          "连接 / 网络": 1,
+          "运行稳定性": 1
+        },
+        "judgement": "地图与定位共同高频，属于底座风险重点"
+      }
+    ]
+  },
+  "insights": [
+    {
+      "module": "地图 / 建图",
+      "action": "Mammotion 动作：从 DropMow、自动建图扩展到地图局部编辑、独立草坪建图、轨迹擦除，并多次修复地图异常、误删和消失。",
+      "inspiration": "我们的关注点：地图资产是长期可用性的核心，应持续监控地图丢失、误删、异常编辑、跨草坪建图和恢复能力。"
+    },
+    {
+      "module": "定位 / 导航 / RTK",
+      "action": "Mammotion 动作：全年多次优化定位精度、iNavi 稳定性、开阔地漂移、RTK 基站移动误报和导航稳定性。",
+      "inspiration": "我们的关注点：定位问题不是单点 bug，应按“定位源—地图—路径—任务恢复”链路看成功率和异常自愈。"
+    },
+    {
+      "module": "任务控制 / 恢复",
+      "action": "Mammotion 动作：新增直接回充、定时充电、最佳回充恢复估算、路径预览，并在 7 月补齐误报解除后的自动恢复。",
+      "inspiration": "我们的关注点：用户感知最强的是任务不中断；需要关注暂停、误报、低电、回桩、恢复的完整闭环。"
+    },
+    {
+      "module": "感知 / 避障 / 误报",
+      "action": "Mammotion 动作：持续扩展障碍物库，优化动物、小物体、细杆检测，同时修复水面、通道堵塞、后轮抬起、被困等误报。",
+      "inspiration": "我们的关注点：感知能力要同时看召回和误报；误报后的降级与恢复体验可能比识别本身更影响口碑。"
+    },
+    {
+      "module": "充电 / 能耗 / 户外环境",
+      "action": "Mammotion 动作：修复智能充电、低温充电、无法充满、低功耗 LiDAR 启动超时和 NetRTK 数据使用。",
+      "inspiration": "我们的关注点：固件应覆盖季节、温度、坡面、弱网、长任务等真实户外工况，而不是只验证标准庭院。"
+    }
+  ],
+  "conclusions": [
+    {
+      "title": "覆盖范围已扩到 2026 年初至今",
+      "body": "本版基于 46 篇 2026 固件 release note，聚合为 17 个不重复更新批次，避免重复内容干扰判断。"
+    },
+    {
+      "title": "节奏判断：先扩功能，后收稳定性",
+      "body": "1–6 月主要在 DropMow、自动建图、地图编辑、路径预览、充电策略和复杂庭院能力上扩张；7 月转向定位、地图、RTK、误报和任务恢复的同步修复。"
+    },
+    {
+      "title": "核心风险：地图与定位是底座",
+      "body": "高频主题集中在地图 / 建图、定位 / 导航、感知 / 避障和任务恢复，说明固件竞争关键不只是新增功能，而是复杂户外环境下的可靠执行。"
+    },
+    {
+      "title": "机型策略：新旧平台并行维护",
+      "body": "LUBA 3 / mini 2 / YUKA mini 2 使用 2.3.x 线高频迭代，LUBA 2 / YUKA 既有平台仍在 1.15.x 线修复连接、坡面、低温、漂移和误检。"
+    }
+  ]
+}
