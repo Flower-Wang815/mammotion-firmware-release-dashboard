@@ -3,8 +3,8 @@
     "dashboard_title": "Mammotion Firmware Release Note 稳定性看板",
     "scope": "Mammotion 割草机固件 Release Note；覆盖 2026 年初至今",
     "source": "Mammotion Firmware Release Notes",
-    "generated_on": "2026/07/22",
-    "core_judgment": "功能扩张后进入稳定性收敛",
+    "generated_on": "2026/08/03",
+    "core_judgment": "新旧平台分层收敛稳定性与安全",
     "lead": "Firmware 看板独立于 App 看板，用来观察底层执行质量、定位 / 地图可靠性、任务恢复、感知误报、充电能耗和复杂户外环境适应性。",
     "tags": [
       "地图 / 建图",
@@ -15,9 +15,103 @@
       "连接 / 网络",
       "运行稳定性"
     ],
-    "data_contract": "Update data.json to refresh GitHub Pages; keep firmware.html stable. Regenerate standalone HTML for local sharing."
+    "data_contract": "Update firmware/data.json to refresh the GitHub Pages board; keep firmware/data.html stable. Regenerate standalone HTML for local sharing."
   },
   "firmware_releases": [
+    {
+      "date": "2026/07/31",
+      "date_range": [
+        "2026/07/31",
+        "2026/07/31"
+      ],
+      "version": "v1.30.29.8",
+      "title": "2026/07/31 - Firmware Release Log（YUKA 系列）",
+      "type": "Safety + Stability Optimization",
+      "models": [
+        "YUKA 2024",
+        "YUKA Plus",
+        "YUKA mini"
+      ],
+      "content": "- Optimized baseband algorithms to adapt to BeiDou system updates, enhancing device positioning accuracy.\n- Optimized obstacle detection to allow the robot to mow over dandelions.\n- Enabled proactive blade shut-off when wheel lift is detected during shuttle turns to enhance safety.\n- Optimized device memory usage to enhance operational stability.",
+      "translation": "- 优化基带算法以适配北斗系统更新，提升设备定位精度。\n- 优化障碍物检测，使机器人可正常割除蒲公英，减少将其误判为障碍。\n- 摆渡转向过程中检测到轮子抬起时，主动关闭刀盘以提升安全性。\n- 优化设备内存使用，提升运行稳定性。",
+      "summary": "【新增功能】\n- 无。\n【优化/修复】\n- 适配北斗系统更新并提升定位精度。\n- 优化蒲公英等低矮目标的障碍识别，减少误避让。\n- 摆渡转向检测到轮抬时主动关闭刀盘；同时优化内存稳定性。\n【覆盖/说明】\n- 覆盖 YUKA 2024、YUKA Plus、YUKA mini，统一版本为 1.30.29.8。\n- 与同日 LUBA 旧平台共享核心优化，但未新增后轮抬起检测。",
+      "trend": "同一稳定性包跨 YUKA 新旧规格同步下发，体现旧平台维护已从单点修复转向定位、感知、安全和资源稳定性的成套升级。",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "运行稳定性",
+        "性能 / 内存"
+      ],
+      "article_count": 3,
+      "sources": [
+        {
+          "date": "2026/07/31",
+          "model": "YUKA mini",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-07-31-2026",
+          "version": "1.30.29.8"
+        },
+        {
+          "date": "2026/07/31",
+          "model": "YUKA Plus",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-plus-07-31-2026",
+          "version": "1.30.29.8"
+        },
+        {
+          "date": "2026/07/31",
+          "model": "YUKA 2024",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-07-31-2026",
+          "version": "1.30.29.8"
+        }
+      ]
+    },
+    {
+      "date": "2026/07/31",
+      "date_range": [
+        "2026/07/31",
+        "2026/07/31"
+      ],
+      "version": "v1.30.29.8",
+      "title": "2026/07/31 - Firmware Release Log（LUBA 系列）",
+      "type": "Feature + Safety Optimization",
+      "models": [
+        "LUBA 2 AWD",
+        "LUBA 2X",
+        "LUBA mini AWD"
+      ],
+      "content": "- Added rear wheel lift detection.\n- Optimized baseband algorithms to adapt to BeiDou system updates, enhancing device positioning accuracy.\n- Optimized obstacle detection to allow the robot to mow over dandelions.\n- Enabled proactive blade shut-off when wheel lift is detected during shuttle turns to enhance safety.\n- Optimized device memory usage to enhance operational stability.",
+      "translation": "- 新增后轮抬起检测。\n- 优化基带算法以适配北斗系统更新，提升设备定位精度。\n- 优化障碍物检测，使机器人可正常割除蒲公英，减少将其误判为障碍。\n- 摆渡转向过程中检测到轮子抬起时，主动关闭刀盘以提升安全性。\n- 优化设备内存使用，提升运行稳定性。",
+      "summary": "【新增功能】\n- 新增后轮抬起检测。\n【优化/修复】\n- 适配北斗系统更新并提升定位精度。\n- 优化蒲公英等低矮目标的障碍识别，减少误避让。\n- 摆渡转向检测到轮抬时主动关闭刀盘；同时优化内存稳定性。\n【覆盖/说明】\n- 覆盖 LUBA 2 AWD、LUBA 2X、LUBA mini AWD，统一版本为 1.30.29.8。\n- 与同日 YUKA 系列共享定位、感知、安全和内存优化，后轮抬起检测为 LUBA 侧新增。",
+      "trend": "7 月末旧平台 1.30.x 线同步吸收北斗适配、感知语义和轮抬安全机制，说明既有机型仍在持续补齐区域定位与作业安全。",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "运行稳定性",
+        "性能 / 内存"
+      ],
+      "article_count": 3,
+      "sources": [
+        {
+          "date": "2026/07/31",
+          "model": "LUBA mini AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-awd-07-31-2026",
+          "version": "1.30.29.8"
+        },
+        {
+          "date": "2026/07/31",
+          "model": "LUBA 2X",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-2-awd-x-07-31-2026",
+          "version": "1.30.29.8"
+        },
+        {
+          "date": "2026/07/31",
+          "model": "LUBA 2 AWD",
+          "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-07-31-2026",
+          "version": "1.30.29.8"
+        }
+      ]
+    },
     {
       "date": "2026/07/18",
       "date_range": [
@@ -42,6 +136,7 @@
         "地图 / 建图",
         "定位 / 导航",
         "任务控制 / 恢复",
+        "感知 / 避障",
         "传感器误报"
       ],
       "article_count": 5,
@@ -100,7 +195,7 @@
       "trend": "先优化性能与检测准确性，再进入误报、地图和任务恢复修复，体现质量问题逐层收敛。",
       "themes": [
         "定位 / 导航",
-        "传感器误报",
+        "感知 / 避障",
         "运行稳定性",
         "性能 / 内存"
       ],
@@ -789,6 +884,90 @@
   ],
   "source_articles": [
     {
+      "date": "2026/07/31",
+      "family": "YUKA mini",
+      "model": "YUKA mini",
+      "version": "1.30.29.8",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-07-31-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "运行稳定性",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/07/31",
+      "family": "YUKA",
+      "model": "YUKA Plus",
+      "version": "1.30.29.8",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-plus-07-31-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "运行稳定性",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/07/31",
+      "family": "YUKA",
+      "model": "YUKA 2024",
+      "version": "1.30.29.8",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-07-31-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "运行稳定性",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/07/31",
+      "family": "LUBA mini",
+      "model": "LUBA mini AWD",
+      "version": "1.30.29.8",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-awd-07-31-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "运行稳定性",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/07/31",
+      "family": "LUBA 2",
+      "model": "LUBA 2X",
+      "version": "1.30.29.8",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-2-awd-x-07-31-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "运行稳定性",
+        "性能 / 内存"
+      ]
+    },
+    {
+      "date": "2026/07/31",
+      "family": "LUBA 2",
+      "model": "LUBA 2 AWD",
+      "version": "1.30.29.8",
+      "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-07-31-2026",
+      "themes": [
+        "定位 / 导航",
+        "任务控制 / 恢复",
+        "感知 / 避障",
+        "运行稳定性",
+        "性能 / 内存"
+      ]
+    },
+    {
       "date": "2026/07/18",
       "family": "YUKA mini",
       "model": "YUKA mini 2 800 LiDAR & 1000",
@@ -798,6 +977,7 @@
         "地图 / 建图",
         "定位 / 导航",
         "任务控制 / 恢复",
+        "感知 / 避障",
         "传感器误报"
       ]
     },
@@ -811,6 +991,7 @@
         "地图 / 建图",
         "定位 / 导航",
         "任务控制 / 恢复",
+        "感知 / 避障",
         "传感器误报"
       ]
     },
@@ -824,6 +1005,7 @@
         "地图 / 建图",
         "定位 / 导航",
         "任务控制 / 恢复",
+        "感知 / 避障",
         "传感器误报"
       ]
     },
@@ -837,6 +1019,7 @@
         "地图 / 建图",
         "定位 / 导航",
         "任务控制 / 恢复",
+        "感知 / 避障",
         "传感器误报"
       ]
     },
@@ -850,6 +1033,7 @@
         "地图 / 建图",
         "定位 / 导航",
         "任务控制 / 恢复",
+        "感知 / 避障",
         "传感器误报"
       ]
     },
@@ -861,7 +1045,7 @@
       "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-2-1000-800-lidar-07-14-2026",
       "themes": [
         "定位 / 导航",
-        "传感器误报",
+        "感知 / 避障",
         "运行稳定性",
         "性能 / 内存"
       ]
@@ -874,7 +1058,7 @@
       "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-yuka-mini-2-500-800-07-14-2026",
       "themes": [
         "定位 / 导航",
-        "传感器误报",
+        "感知 / 避障",
         "运行稳定性",
         "性能 / 内存"
       ]
@@ -887,7 +1071,7 @@
       "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1500-07-14-2026",
       "themes": [
         "定位 / 导航",
-        "传感器误报",
+        "感知 / 避障",
         "运行稳定性",
         "性能 / 内存"
       ]
@@ -900,7 +1084,7 @@
       "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-mini-2-1000-07-14-2026",
       "themes": [
         "定位 / 导航",
-        "传感器误报",
+        "感知 / 避障",
         "运行稳定性",
         "性能 / 内存"
       ]
@@ -913,7 +1097,7 @@
       "url": "https://support.mammotion.com/portal/en/kb/articles/release-log-luba-3-07-14-2026",
       "themes": [
         "定位 / 导航",
-        "传感器误报",
+        "感知 / 避障",
         "运行稳定性",
         "性能 / 内存"
       ]
@@ -1489,80 +1673,80 @@
   ],
   "topics": [
     {
-      "name": "定位 / 导航",
-      "count": 40,
-      "total": 46,
-      "ratio": 0.87,
+      "name": "感知 / 避障",
+      "count": 47,
+      "total": 52,
+      "ratio": 0.904,
       "level": "high"
     },
     {
-      "name": "传感器误报",
-      "count": 38,
-      "total": 46,
-      "ratio": 0.826,
+      "name": "定位 / 导航",
+      "count": 46,
+      "total": 52,
+      "ratio": 0.885,
       "level": "high"
     },
     {
       "name": "运行稳定性",
-      "count": 38,
-      "total": 46,
-      "ratio": 0.826,
+      "count": 44,
+      "total": 52,
+      "ratio": 0.846,
       "level": "high"
     },
     {
-      "name": "感知 / 避障",
-      "count": 31,
-      "total": 46,
-      "ratio": 0.674,
+      "name": "传感器误报",
+      "count": 33,
+      "total": 52,
+      "ratio": 0.635,
       "level": "high"
     },
     {
       "name": "充电 / 能耗",
       "count": 27,
-      "total": 46,
-      "ratio": 0.587,
+      "total": 52,
+      "ratio": 0.519,
       "level": "mid"
     },
     {
       "name": "地图 / 建图",
       "count": 24,
-      "total": 46,
-      "ratio": 0.522,
+      "total": 52,
+      "ratio": 0.462,
+      "level": "mid"
+    },
+    {
+      "name": "任务控制 / 恢复",
+      "count": 24,
+      "total": 52,
+      "ratio": 0.462,
+      "level": "mid"
+    },
+    {
+      "name": "性能 / 内存",
+      "count": 22,
+      "total": 52,
+      "ratio": 0.423,
       "level": "mid"
     },
     {
       "name": "连接 / 网络",
       "count": 21,
-      "total": 46,
-      "ratio": 0.457,
+      "total": 52,
+      "ratio": 0.404,
       "level": "mid"
     },
     {
       "name": "地形 / 草坪保护",
       "count": 19,
-      "total": 46,
-      "ratio": 0.413,
-      "level": "mid"
-    },
-    {
-      "name": "任务控制 / 恢复",
-      "count": 18,
-      "total": 46,
-      "ratio": 0.391,
-      "level": "low"
-    },
-    {
-      "name": "性能 / 内存",
-      "count": 16,
-      "total": 46,
-      "ratio": 0.348,
+      "total": 52,
+      "ratio": 0.365,
       "level": "low"
     },
     {
       "name": "边界 / 边缘割草",
       "count": 12,
-      "total": 46,
-      "ratio": 0.261,
+      "total": 52,
+      "ratio": 0.231,
       "level": "low"
     }
   ],
@@ -1570,9 +1754,9 @@
     {
       "period": "2026/07",
       "recency": "newest",
-      "title": "跨主力机型同步质量修复",
-      "body": "LUBA 3、LUBA mini 2、YUKA mini 2 同步修复定位失败、地图消失、RTK 误报移动、后轮抬起误报与任务自动恢复。",
-      "signal": "从功能扩张转入稳定性收敛。"
+      "title": "新旧平台分层收敛定位、感知与安全",
+      "body": "月中 2.3.x 主力新平台同步修复定位、地图、RTK、轮抬误报与任务恢复；月末 1.30.x 旧平台适配北斗更新，并补强蒲公英识别、轮抬刀盘安全和内存稳定性。",
+      "signal": "稳定性收敛从新平台扩展到既有平台，且开始强调区域定位适配与主动安全。"
     },
     {
       "period": "2026/06",
@@ -1628,7 +1812,7 @@
           "地图 / 建图": 9,
           "任务控制 / 恢复": 10,
           "定位 / 导航": 10,
-          "感知 / 避障": 10,
+          "感知 / 避障": 12,
           "充电 / 能耗": 9,
           "连接 / 网络": 4,
           "运行稳定性": 11
@@ -1642,7 +1826,7 @@
           "地图 / 建图": 3,
           "任务控制 / 恢复": 2,
           "定位 / 导航": 5,
-          "感知 / 避障": 3,
+          "感知 / 避障": 5,
           "充电 / 能耗": 2,
           "连接 / 网络": 2,
           "运行稳定性": 4
@@ -1656,7 +1840,7 @@
           "地图 / 建图": 4,
           "任务控制 / 恢复": 1,
           "定位 / 导航": 5,
-          "感知 / 避障": 3,
+          "感知 / 避障": 5,
           "充电 / 能耗": 3,
           "连接 / 网络": 3,
           "运行稳定性": 4
@@ -1678,6 +1862,20 @@
         "judgement": "地图与定位共同高频，属于底座风险重点"
       },
       {
+        "model": "LUBA 2 AWD",
+        "article_count": 3,
+        "cells": {
+          "地图 / 建图": 0,
+          "任务控制 / 恢复": 1,
+          "定位 / 导航": 3,
+          "感知 / 避障": 3,
+          "充电 / 能耗": 2,
+          "连接 / 网络": 2,
+          "运行稳定性": 3
+        },
+        "judgement": "覆盖问题面较宽，需按版本持续追踪"
+      },
+      {
         "model": "LUBA mini LiDAR 1500",
         "article_count": 3,
         "cells": {
@@ -1692,13 +1890,27 @@
         "judgement": "地图与定位共同高频，属于底座风险重点"
       },
       {
+        "model": "YUKA 2024",
+        "article_count": 3,
+        "cells": {
+          "地图 / 建图": 0,
+          "任务控制 / 恢复": 1,
+          "定位 / 导航": 3,
+          "感知 / 避障": 3,
+          "充电 / 能耗": 2,
+          "连接 / 网络": 2,
+          "运行稳定性": 3
+        },
+        "judgement": "覆盖问题面较宽，需按版本持续追踪"
+      },
+      {
         "model": "YUKA mini 2 800 LiDAR & 1000",
         "article_count": 3,
         "cells": {
           "地图 / 建图": 2,
           "任务控制 / 恢复": 1,
           "定位 / 导航": 3,
-          "感知 / 避障": 1,
+          "感知 / 避障": 3,
           "充电 / 能耗": 1,
           "连接 / 网络": 1,
           "运行稳定性": 2
@@ -1706,29 +1918,57 @@
         "judgement": "地图与定位共同高频，属于底座风险重点"
       },
       {
-        "model": "LUBA 2 AWD",
+        "model": "LUBA 2X",
         "article_count": 2,
         "cells": {
           "地图 / 建图": 0,
-          "任务控制 / 恢复": 0,
+          "任务控制 / 恢复": 1,
           "定位 / 导航": 2,
           "感知 / 避障": 2,
-          "充电 / 能耗": 2,
-          "连接 / 网络": 2,
+          "充电 / 能耗": 1,
+          "连接 / 网络": 1,
           "运行稳定性": 2
         },
         "judgement": "覆盖问题面较宽，需按版本持续追踪"
       },
       {
-        "model": "YUKA 2024",
+        "model": "LUBA mini AWD",
         "article_count": 2,
         "cells": {
           "地图 / 建图": 0,
-          "任务控制 / 恢复": 0,
+          "任务控制 / 恢复": 1,
           "定位 / 导航": 2,
           "感知 / 避障": 2,
-          "充电 / 能耗": 2,
-          "连接 / 网络": 2,
+          "充电 / 能耗": 1,
+          "连接 / 网络": 1,
+          "运行稳定性": 2
+        },
+        "judgement": "覆盖问题面较宽，需按版本持续追踪"
+      },
+      {
+        "model": "YUKA Plus",
+        "article_count": 2,
+        "cells": {
+          "地图 / 建图": 0,
+          "任务控制 / 恢复": 1,
+          "定位 / 导航": 2,
+          "感知 / 避障": 2,
+          "充电 / 能耗": 1,
+          "连接 / 网络": 1,
+          "运行稳定性": 2
+        },
+        "judgement": "覆盖问题面较宽，需按版本持续追踪"
+      },
+      {
+        "model": "YUKA mini",
+        "article_count": 2,
+        "cells": {
+          "地图 / 建图": 0,
+          "任务控制 / 恢复": 1,
+          "定位 / 导航": 2,
+          "感知 / 避障": 2,
+          "充电 / 能耗": 1,
+          "连接 / 网络": 1,
           "运行稳定性": 2
         },
         "judgement": "覆盖问题面较宽，需按版本持续追踪"
@@ -1740,68 +1980,12 @@
           "地图 / 建图": 1,
           "任务控制 / 恢复": 1,
           "定位 / 导航": 2,
-          "感知 / 避障": 0,
+          "感知 / 避障": 2,
           "充电 / 能耗": 0,
           "连接 / 网络": 0,
           "运行稳定性": 1
         },
         "judgement": "地图与定位共同高频，属于底座风险重点"
-      },
-      {
-        "model": "LUBA 2X",
-        "article_count": 1,
-        "cells": {
-          "地图 / 建图": 0,
-          "任务控制 / 恢复": 0,
-          "定位 / 导航": 1,
-          "感知 / 避障": 1,
-          "充电 / 能耗": 1,
-          "连接 / 网络": 1,
-          "运行稳定性": 1
-        },
-        "judgement": "覆盖问题面较宽，需按版本持续追踪"
-      },
-      {
-        "model": "LUBA mini AWD",
-        "article_count": 1,
-        "cells": {
-          "地图 / 建图": 0,
-          "任务控制 / 恢复": 0,
-          "定位 / 导航": 1,
-          "感知 / 避障": 1,
-          "充电 / 能耗": 1,
-          "连接 / 网络": 1,
-          "运行稳定性": 1
-        },
-        "judgement": "覆盖问题面较宽，需按版本持续追踪"
-      },
-      {
-        "model": "YUKA Plus",
-        "article_count": 1,
-        "cells": {
-          "地图 / 建图": 0,
-          "任务控制 / 恢复": 0,
-          "定位 / 导航": 1,
-          "感知 / 避障": 1,
-          "充电 / 能耗": 1,
-          "连接 / 网络": 1,
-          "运行稳定性": 1
-        },
-        "judgement": "覆盖问题面较宽，需按版本持续追踪"
-      },
-      {
-        "model": "YUKA mini",
-        "article_count": 1,
-        "cells": {
-          "地图 / 建图": 0,
-          "任务控制 / 恢复": 0,
-          "定位 / 导航": 1,
-          "感知 / 避障": 1,
-          "充电 / 能耗": 1,
-          "连接 / 网络": 1,
-          "运行稳定性": 1
-        },
-        "judgement": "覆盖问题面较宽，需按版本持续追踪"
       },
       {
         "model": "YUKA mini Vision 700",
@@ -1827,8 +2011,8 @@
     },
     {
       "module": "定位 / 导航 / RTK",
-      "action": "Mammotion 动作：全年多次优化定位精度、iNavi 稳定性、开阔地漂移、RTK 基站移动误报和导航稳定性。",
-      "inspiration": "我们的关注点：定位问题不是单点 bug，应按“定位源—地图—路径—任务恢复”链路看成功率和异常自愈。"
+      "action": "Mammotion 动作：全年多次优化定位精度、iNavi 稳定性、开阔地漂移、RTK 基站移动误报；7 月末又针对北斗系统更新优化旧平台基带算法。",
+      "inspiration": "我们的关注点：定位问题不是单点 bug，还受卫星系统与区域环境变化影响，应按“定位源—地图—路径—任务恢复”链路看成功率和异常自愈。"
     },
     {
       "module": "任务控制 / 恢复",
@@ -1837,8 +2021,8 @@
     },
     {
       "module": "感知 / 避障 / 误报",
-      "action": "Mammotion 动作：持续扩展障碍物库，优化动物、小物体、细杆检测，同时修复水面、通道堵塞、后轮抬起、被困等误报。",
-      "inspiration": "我们的关注点：感知能力要同时看召回和误报；误报后的降级与恢复体验可能比识别本身更影响口碑。"
+      "action": "Mammotion 动作：持续扩展障碍物库，优化动物、小物体、细杆和蒲公英识别，同时修复水面、通道堵塞、后轮抬起、被困等误报，并增加轮抬时主动停刀。",
+      "inspiration": "我们的关注点：感知能力要同时看召回、误报和安全联动；识别结果如何触发停刀、降级与恢复，可能比识别本身更影响口碑。"
     },
     {
       "module": "充电 / 能耗 / 户外环境",
@@ -1849,19 +2033,19 @@
   "conclusions": [
     {
       "title": "覆盖范围已扩到 2026 年初至今",
-      "body": "本版基于 46 篇 2026 固件 release note，聚合为 17 个不重复更新批次，避免重复内容干扰判断。"
+      "body": "本版基于 52 篇 2026 固件 release note，聚合为 19 个不重复更新批次，避免重复内容干扰判断。"
     },
     {
-      "title": "节奏判断：先扩功能，后收稳定性",
-      "body": "1–6 月主要在 DropMow、自动建图、地图编辑、路径预览、充电策略和复杂庭院能力上扩张；7 月转向定位、地图、RTK、误报和任务恢复的同步修复。"
+      "title": "节奏判断：功能扩张后分层收稳定性",
+      "body": "1–6 月扩展 DropMow、自动建图、地图编辑、路径预览、充电策略和复杂庭院能力；7 月先收敛 2.3.x 新平台可靠性，再将北斗适配、感知和主动安全同步到 1.30.x 既有平台。"
     },
     {
-      "title": "核心风险：地图与定位是底座",
-      "body": "高频主题集中在地图 / 建图、定位 / 导航、感知 / 避障和任务恢复，说明固件竞争关键不只是新增功能，而是复杂户外环境下的可靠执行。"
+      "title": "核心风险：地图定位与安全联动是底座",
+      "body": "高频主题集中在地图 / 建图、定位 / 导航、感知 / 避障和任务恢复；7 月末轮抬主动停刀进一步说明，竞争已从“能识别”走向“识别后安全执行”。"
     },
     {
       "title": "机型策略：新旧平台并行维护",
-      "body": "LUBA 3 / mini 2 / YUKA mini 2 使用 2.3.x 线高频迭代，LUBA 2 / YUKA 既有平台仍在 1.15.x 线修复连接、坡面、低温、漂移和误检。"
+      "body": "LUBA 3 / mini 2 / YUKA mini 2 使用 2.3.x 线高频迭代；LUBA 2 / 2X、LUBA mini AWD、YUKA 2024 / Plus / mini 则在 1.30.x 线同步获得区域定位、感知、安全和内存稳定性升级。"
     }
   ]
 }
